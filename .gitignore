@@ -1,0 +1,13 @@
+.venv/
+.venv-ml/
+**/.venv*/
+**/.wheelhouse/
+**/node_modules/
+**/dist/
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
